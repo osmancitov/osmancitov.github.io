@@ -239,7 +239,7 @@ También se le ha llamado: «las láminas». «Tipográfico de impacto» y «car
 
 El protocolo completo para destilar una obra en la Destilería, la sala del sitio que destila libros: elige la unidad fuente, selecciona sus párrafos, los teje en una lectura que se sigue completa, de principio a fin, hace el dibujo de cada unidad, arma la página y la revisa antes de entregarla.
 
-También se le ha llamado: «destilar»*, «el destilado»*. Hasta el 25 de octubre de 2026 este protocolo vivía entero en el método predecesor de Cobertura Léxica.
+También se le ha llamado: «destilar»*, «el destilado»*.
 
 **Cuándo se aplica:** al destilar una obra, o una parte de ella, en la Destilería, de la elección de la unidad a la entrega.
 
@@ -249,7 +249,7 @@ También se le ha llamado: «destilar»*, «el destilado»*. Hasta el 25 de octu
 
 [Abrir documento](https://github.com/osmancitov/osmancitov.github.io/blob/main/md/cobertura-lexica.md)
 
-Es el método aprobado para seleccionar párrafos enteros por cobertura de vocabulario. Verifica la fuente antes del cálculo, fija las entradas y comprueba la ejecución. El valor literario se juzga por lectura ciega, no por cobertura. Sustituye a su método predecesor desde el 27 de octubre de 2026; aprobarlo no demuestra que seleccione mejores pasajes.
+Es el método aprobado para seleccionar párrafos enteros por cobertura de vocabulario. Verifica la fuente antes del cálculo, fija las entradas y comprueba la ejecución. El valor literario se juzga por lectura ciega, no por cobertura. Aprobarlo no demuestra que seleccione mejores pasajes.
 
 **Cuándo se aplica:** cuando Destilar una obra pide seleccionar los párrafos de una unidad, o cuando se encarga solo esa selección.
 

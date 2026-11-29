@@ -32,7 +32,7 @@ La rutina sigue estos pasos:
 
 Notas:
 
-- Por qué se excluyen los pares en `BREAK`: la dirección de 24 horas también devuelve esos pares, pero con datos que no son de las últimas 24 horas. El 13 de noviembre de 2026 se comprobó con BETAUSDT, en `BREAK`: la respuesta decía -64 % y fechas de apertura y cierre del día, pero su último dato era una operación del 16 de abril de 2025. Esos pares, con porcentajes de operaciones antiguas, aparecían entre los *losers* y los *gainers* como si fueran movimientos de hoy. La documentación de Binance describe una ventana móvil de 24 horas y no explica este comportamiento. El 13 de noviembre de 2026 el catálogo solo tenía pares en `TRADING` y en `BREAK`.
+- Por qué se excluyen los pares en `BREAK`: la dirección de 24 horas también devuelve esos pares, pero con datos que no son de las últimas 24 horas. Por ejemplo, BETAUSDT, en `BREAK`, mostraba -64 % y fechas de apertura y cierre del día, pero su último dato era una operación del 16 de abril de 2025. Esos pares, con porcentajes de operaciones antiguas, aparecían entre los *losers* y los *gainers* como si fueran movimientos de hoy. La documentación de Binance describe una ventana móvil de 24 horas y no explica este comportamiento.
 - La ventana de la dirección de 24 horas es móvil: cubre las últimas 24 horas hasta el momento de la consulta. Quien pida «los de hoy» recibe esa ventana, salvo que pida otro intervalo.
 - Para otra ventana la API tiene otra dirección, `https://data-api.binance.vision/api/v3/ticker`, con el tamaño en el parámetro `windowSize`, por ejemplo `1h` o `4h`; el valor por defecto es `1d`. Es una dirección distinta, no un parámetro de la de 24 horas.
 - Si la dirección base `https://api.binance.com` responde que el servicio no está disponible desde la ubicación, se usa la base pública de datos de mercado, `https://data-api.binance.vision`.
@@ -41,7 +41,7 @@ Fuente: la [documentación oficial de la API de Binance Spot](https://github.com
 
 ## Formato de la publicación
 
-La entrada del 13 de noviembre de 2026, con sus recortes de texto, es la referencia del formato: imagen de apertura, presentación breve, proporciones y las tres listas. Las explicaciones del método permanecen en este módulo; la página no las repite ni añade advertencias que el autor retiró.
+La entrada del 13 de noviembre de 2026, con sus recortes de texto, es la referencia del formato: imagen de apertura, presentación breve, proporciones y las tres listas. Las explicaciones del método permanecen en este módulo; la página no las repite ni añade advertencias.
 
 Las tablas llevan la columna **Activo**, no «Par», y muestran el nombre del activo sin el sufijo USDT: BTC, ETH, BNB. El par completo, como BTCUSDT, queda en los datos de trabajo, en la ordenación y en la comparación con el registro, y no aparece en la tabla. La sección «Fuentes» lleva una sola aclaración breve: los precios y las variaciones son los de los pares con USDT, que se toma como aproximación al dólar, y los importes en dólares parten de capitalizaciones en dólares. No se etiqueta todo como USDT: los importes ponderados no son precios en USDT.
 
@@ -62,6 +62,6 @@ Antes de entregar la lista se comprueba, con la respuesta de la API a la vista:
 7. **Posiciones de la lista completa.** Si se entregó la rutina, cada par lleva su posición en la lista completa y su variación con tres decimales, sin reiniciar la cuenta, y los empates siguen el orden alfabético del símbolo.
 8. **Neutros presentes.** Si se entregó la rutina, aparecen todos los pares con variación publicada `0.000`, o los dos vecinos del cero si no hay ninguno, sin afirmar que el precio no se movió.
 9. **Proporciones de la misma consulta.** Los recuentos de los tres grupos suman el total de pares filtrados, y cada porcentaje usa ese total como denominador. Las proporciones y las listas salen de la misma consulta.
-10. **Formato breve.** Si se publica, la página sigue la entrada de referencia, sin reponer los bloques retirados ni activar actualizaciones automáticas. Los archivos md y html dicen lo mismo.
+10. **Formato breve.** Si se publica, la página sigue la entrada de referencia, sin añadir bloques que la entrada de referencia no lleva ni activar actualizaciones automáticas. Los archivos md y html dicen lo mismo.
 
 © 2026 Osmancito

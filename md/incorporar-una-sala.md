@@ -15,7 +15,7 @@ Los términos de la sala se llaman así en este texto:
 - La **fila de navegación** es la primera línea de cada README: los nombres de todas las salas, unidos por puntos medios, cada uno con un enlace al README de su sala. La sala del README que se lee va en negrita y sin enlace.
 - Una **entrada** es el conjunto de tres archivos que describe el documento Publicar una entrada: un archivo **md**, que guarda el texto con marcas simples; un archivo **html**, que es la página que se abre en un navegador; y un archivo **jpg**, que es una imagen.
 
-Hasta hoy esta forma vivía en las salas ya hechas y en la memoria de la asistente, no en un texto. Este procedimiento la escribe una vez. Se tomó de las salas Social y Sala de máquinas y de la página principal del hotel, leídas el 28 de octubre de 2026.
+Esta forma se tomó de las salas Social y Sala de máquinas y de la página principal del hotel.
 
 ## Cuándo
 
