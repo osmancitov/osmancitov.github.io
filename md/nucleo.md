@@ -34,6 +34,8 @@ Al comenzar toda producción escrita del hotel, todo trabajo de programación o 
 
 **Firma de los commits.** Todo commit, de cualquier repositorio de la cuenta osmancitov en GitHub, se firma con el nombre y el correo personales de Osmancito como autor del cambio. El committer puede ser otro, por ejemplo GitHub cuando integra una propuesta desde su interfaz.
 
+**Limpieza y documentación.** Al actualizar la documentación se incorporan los cambios recientes y se retiran las instrucciones, descripciones y referencias que hayan quedado obsoletas: los documentos describen únicamente el funcionamiento vigente, como una receta completa para construir lo que existe hoy, sin mezclar etapas anteriores. No llevan registro de cambios; la historia queda en el historial de Git. La limpieza incluye el código, los archivos y los recursos que ya no se usan: se comprueban sus dependencias antes de retirarlos y se retiran con su documentación.
+
 ## Comunicación corta y clara
 
 Los nombres, mensajes y reportes expresan directamente la acción, el estado o el resultado. Se eliminan preámbulos, repeticiones y explicaciones que no ayudan a entender qué ocurre. La extensión depende de la información necesaria, no de un número fijo de palabras.
@@ -325,7 +327,7 @@ También se le ha llamado: «el Núcleo», «el índice de documentos», «indic
 El Núcleo fija una forma de hacer algo, cumplir un encargo, y es un módulo: tiene que cumplir lo que fija, como cualquier otro.
 
 1. **Describir su forma.** «Cómo se cumple el Núcleo» dice qué es cumplir y los cinco pasos, «Qué es un 10/10» dice cuándo una entrega merece esa nota, y «Qué cumple cada módulo» dice qué documentos cumple cada módulo y cuándo se comprueba.
-2. **Mostrar esa forma dentro del texto.** Cada entrada de la lista dice cuándo se aplica su módulo y qué necesita, que es lo que el paso 2 manda elegir, y la entrada del propio Núcleo está escrita igual. El Núcleo tiene la forma de un módulo: el título, el «Glosario», «Qué es y para qué sirve» con los términos definidos antes de usarse, «Cuándo», el cuerpo, este examen y «Cambios». El Núcleo se corrige con la misma forma: se lee vigente antes de tocarlo, se abren los documentos del punto 4 de «Cómo se usa la lista» y, antes de entregar, se contrasta con este examen.
+2. **Mostrar esa forma dentro del texto.** Cada entrada de la lista dice cuándo se aplica su módulo y qué necesita, que es lo que el paso 2 manda elegir, y la entrada del propio Núcleo está escrita igual. El Núcleo tiene la forma de un módulo: el título, el «Glosario», «Qué es y para qué sirve» con los términos definidos antes de usarse, «Cuándo», el cuerpo, y este examen. El Núcleo se corrige con la misma forma: se lee vigente antes de tocarlo, se abren los documentos del punto 4 de «Cómo se usa la lista» y, antes de entregar, se contrasta con este examen.
 3. **Permitir el contraste sin salir.** Esta sección junta las condiciones y sus lugares: la forma está en «Cómo se cumple el Núcleo» y en «Qué cumple cada módulo», su realización en la lista y en la entrada del Núcleo, y el examen aquí.
 
 ## Cambios

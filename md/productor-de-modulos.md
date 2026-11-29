@@ -48,13 +48,15 @@ Un módulo nace cuando una manera de trabajar no debería seguir viviendo solo e
 
 ## La forma de un módulo
 
-1. **El nombre** del módulo, como título, en la primera línea, sin nada delante: ni fecha ni otra marca. La fecha de un cambio va en «Cambios». Es un nombre propio que dice lo que el procedimiento hace, como «Productor de Módulos» dice lo que hace este. El archivo lleva el mismo nombre en minúsculas, sin acentos y con guiones, y la terminación `.md`, como `productor-de-modulos.md`.
+1. **El nombre** del módulo, como título, en la primera línea, sin nada delante: ni fecha ni otra marca. Es un nombre propio que dice lo que el procedimiento hace, como «Productor de Módulos» dice lo que hace este. El archivo lleva el mismo nombre en minúsculas, sin acentos y con guiones, y la terminación `.md`, como `productor-de-modulos.md`.
 2. **«Qué es y para qué sirve»**: qué hace el procedimiento y para qué existe, dicho desde la primera frase: la sección abre explicando el tema del módulo, no definiendo otros términos. Lo que haga falta explicar antes para entenderla va en una sección de definiciones previa, o se define donde cada término aparece por primera vez, como manda el Dominio Cero.
 3. **«Cuándo»**: cuándo se aplica el módulo, sea una hora fija, un hecho que lo dispara o el tipo de texto o trabajo que lo exige. Si cabe en una frase, puede ir dentro de «Qué es y para qué sirve».
 4. **El cuerpo**: el procedimiento en pasos o las reglas ordenadas por temas.
 5. **«Revisión antes de entregar»**, si el módulo produce entregas (un texto, una página, una imagen, un mensaje) o fija una forma que se comprueba sobre un texto: la lista de comprobaciones que cada entrega tiene que pasar. Un módulo que fija una forma, como el Documento Ejemplar o el Núcleo, puede llamar a esta parte «Su propio examen», porque en él la comprobación es que su propio texto cumpla la forma.
 6. **«Publicar»**, si el trabajo termina en páginas: las reglas comunes de publicación del hotel.
-7. **«Cambios»**: cuando el módulo se corrige, cada corrección se anota en esa sección, con su fecha, qué cambió y por qué. Un módulo recién nacido todavía no la lleva: no tiene correcciones que anotar.
+7. **Solo lo vigente**: el módulo describe únicamente el funcionamiento que rige hoy, con los cambios recientes ya incorporados, de modo que se pueda reconstruir desde cero lo que existe sin pasar por etapas anteriores. No exige una sección de cambios: lo retirado se elimina del texto y su historia queda en el historial de Git.
+
+**Al actualizar un módulo.** Se incorporan los cambios recientes y se retiran las instrucciones, descripciones y referencias que hayan quedado obsoletas, incluidos los nombres, rutas y ejemplos de un modo de trabajar abandonado. Lo mismo se hace con el código, los archivos y los recursos que ese módulo gobierna y que ya no se usan: antes de retirarlos se comprueba que nada vigente dependa de ellos, y se retiran juntos con su documentación.
 
 La forma sirve al método, no al revés: un módulo lleva las partes que su trabajo necesita y ninguna más. Una parte con otro nombre cumple la forma si hace lo que la forma pide; solo se corrige un módulo cuando no lo hace, no por el nombre de sus encabezados.
 
