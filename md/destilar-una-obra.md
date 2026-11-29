@@ -4,7 +4,7 @@
 
 Es el protocolo que destila una obra: escribe la presentación de la obra y su descripción, elige la unidad fuente, selecciona sus párrafos por cobertura léxica, los teje en una lectura que se sigue completa, de principio a fin, con textos propios, hace el dibujo de cada unidad, arma la página y la revisa antes de entregarla. Se aplica a las obras que se trabajan en la Destilería, la sala del sitio que destila libros. Un **repositorio** es una carpeta que guarda archivos y el historial de sus cambios. Un **módulo** es un texto del hotel que fija por escrito una regla o cómo se hace un trabajo, para que la regla se cumpla y el trabajo salga igual cada vez sin depender de la memoria de nadie, persona o máquina.
 
-[Cobertura Léxica](https://github.com/osmancitov/osmancitov.github.io/blob/main/md/cobertura-lexica.md) es el método de selección aprobado. Este texto ordena todo el trabajo y remite a los demás documentos.
+[Cobertura Léxica](https://github.com/osmancitov/osmancitov.github.io/blob/main/md/cobertura-lexica.md) es el método de selección aprobado. Este texto ordena todo el trabajo y remite a los demás documentos. Un cambio en el método de selección no obliga a rehacer los destilados ya publicados.
 
 ## Cuándo
 

@@ -116,4 +116,6 @@ Un párrafo cuyos términos ya están cubiertos tiene puntaje cero. Entra solo s
 
 ## Estado de las pruebas
 
-La prueba de selección está pendiente. Ninguna comprobación hecha hasta ahora valida el programa de selección ni demuestra superioridad literaria. Antes de ejecutarla se verifica la fuente del alcance elegido y se fijan las cinco entradas.
+El 27 de octubre de 2026 se cotejó un pasaje de Babette, en *White Noise*, del escritor estadounidense Don DeLillo, con un [extracto de una edición independiente](https://penguinrandomhousehighereducation.com/book/?isbn=9780143129554). El cotejo permitió reparar un párrafo dividido y sus cursivas. Esa comprobación no valida el resto de la obra ni todo el tramo de los capítulos 1–7. Tampoco valida el programa de selección ni demuestra superioridad literaria.
+
+La prueba de selección está pendiente. Antes de ejecutarla se verifica la fuente del alcance elegido y se fijan las cinco entradas.
