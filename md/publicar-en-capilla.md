@@ -57,16 +57,4 @@ Antes de publicar, se comprueba con la entrada a la vista:
 2. Se publica directo, sin esperar confirmación.
 3. Todo texto público cumple el dominio cero: cada palabra con el significado del diccionario o definida en su primera aparición.
 
-## Cambios
-
-8 de noviembre de 2026: se retira la declaración fija del lector cero que abría el texto, y el sitio pasa a llamarse «el hotel» en lugar de «la casa». A pedido de Osmancito.
-
-1 de noviembre de 2026: la firma de los commits deja de repetirse aquí; la regla queda una sola vez en el hotel, en el Núcleo. A pedido de Osmancito.
-
-30 de octubre de 2026: se añade «Revisión antes de entregar», que reúne los controles que estaban repartidos en el texto y comprueba la página ya publicada, y se dice cómo se aplica Elementos de Estilo a la prosa lírica de la Capilla. La fecha de la versión anterior, 23 de octubre de 2026, que abría el archivo, pasa a esta sección porque la primera línea es solo el título. A pedido de Osmancito.
-
-30 de octubre de 2026: define «casa», «README» y «asistente» donde aparecen por primera vez y reemplaza «este módulo» por «este texto». A pedido de Osmancito.
-
-30 de octubre de 2026: la hora se nombra solo con UTC-4, sin «hora de Caracas», como prefiere Osmancito. A pedido de Osmancito.
-
 © 2026 Osmancito

@@ -119,17 +119,3 @@ Un párrafo cuyos términos ya están cubiertos tiene puntaje cero. Entra solo s
 El 27 de octubre de 2026 se cotejó un pasaje de Babette, en *White Noise*, del escritor estadounidense Don DeLillo, con un [extracto de una edición independiente](https://penguinrandomhousehighereducation.com/book/?isbn=9780143129554). El cotejo permitió reparar un párrafo dividido y sus cursivas. Esa comprobación no valida el resto de la obra ni todo el tramo de los capítulos 1–7. Tampoco valida el programa de selección ni demuestra superioridad literaria.
 
 La prueba de selección queda pendiente. Antes de ejecutarla se verifica la fuente del alcance elegido y se fijan las cinco entradas.
-
-## Cambios
-
-8 de noviembre de 2026: se retira la declaración fija del lector cero que abría el texto, y el sitio pasa a llamarse «el hotel» en lugar de «la casa». A pedido de Osmancito.
-
-1 de noviembre de 2026: cuando una reparación une párrafos que ya tenían número, el párrafo unido conserva el número del primero. Nace de una corrección a La psicología del dinero: un párrafo que el EPUB partía en dos quedó rotulado con dos números. A pedido de Osmancito.
-
-30 de octubre de 2026: se define EPUB, HTML y Markdown, que el texto usaba sin explicar, y se dice qué son los puentes y las glosas con remisión a Destilar una obra. La declaración del lector cero pasa a ser la fija de todos los módulos y se añade «Cuándo». La fecha de la versión anterior, 27 de octubre de 2026, que abría el archivo, pasa a esta sección porque la primera línea es solo el título. A pedido de Osmancito.
-
-27 de octubre de 2026: se unifican la revisión de fuente, la selección y la comprobación. Se distingue cumplir las reglas de repetir el resultado, y ambas cosas de juzgar el valor literario mediante lectura ciega. Se instala Cobertura Léxica como método aprobado en lugar de su método predecesor, sin cambiar la fórmula ni ejecutar la prueba. Los errores que aparezcan se revisarán y corregirán. A pedido de Osmancito.
-
-27 de octubre de 2026: las referencias al método predecesor pasan a Cobertura Léxica, su descendiente directo, sin atribuirle resultados de cálculos anteriores. A pedido de Osmancito.
-
-30 de octubre de 2026: define «módulo» y «md» y se mantiene el nombre «módulo» para Destilar una obra, porque el texto los usaba sin explicarlos. A pedido de Osmancito.

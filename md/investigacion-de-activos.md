@@ -101,29 +101,4 @@ Antes de entregarse, el informe pasa esta revisión entera, con el texto a la vi
 4. No afirma de memoria: lo que no se abrió no se cuenta como si se hubiera abierto.
 5. No presenta como conocido de antemano un dato que solo se documenta después del evento.
 
-## Cambios
-
-12 de noviembre de 2026: «La glosa de un evento» suma el punto «Qué se esperaba antes». El módulo fija las clases de fuentes para un evento y el registro de cobertura, y la revisión y los límites recogen ambas cosas.
-
-11 de noviembre de 2026: la revisión final corrige la concordancia de la regla de lectura y la remisión al encabezado «Cómo se escribe la entrega», para que rija sin ambigüedad las tres formas.
-
-11 de noviembre de 2026: se admite el evento como objeto y se fija su glosa: hecho, contexto, reacción comprobada, explicaciones contrastadas y alcance de la conclusión. El reportaje inicial queda como referencia, no como límite ni explicación heredada. Se conservan la visión de un activo, los estudios y los límites de cada encargo. A pedido de Osmancito.
-
-8 de noviembre de 2026: se retira la declaración fija del lector cero que abría el texto, y el sitio pasa a llamarse «el hotel» en lugar de «la casa». A pedido de Osmancito.
-
-30 de octubre de 2026: lo común de escribir para el lector cero (explicar antes de usar, lo necesario y solo eso, el orden, la lectura en frío) pasa al Dominio Cero. Este módulo conserva lo propio de investigar: el recorrido parte del objeto, se separan sus partes y se fijan qué debe poder decir el lector al final. A pedido de Osmancito.
-
-30 de octubre de 2026: se agrega cómo se arma el recorrido de un estudio desde el objeto, sin pedir al autor lista de lecciones ni de preguntas; el paso 1 aclara qué no se pregunta al autor y la revisión suma la lectura en frío. A pedido de Osmancito.
-
-30 de octubre de 2026: el Núcleo se describe como la lista de los módulos, no de los procedimientos, porque todos los documentos de `md` son módulos. A pedido de Osmancito.
-
-30 de octubre de 2026: la declaración del lector cero pasa a nombrar «este texto» en lugar de «este procedimiento», igual que todos los módulos, porque no todo módulo es un procedimiento. A pedido de Osmancito.
-
-30 de octubre de 2026: la ruta de lectura (qué documentos abrir y en qué orden) sale de este módulo y queda solo en el Núcleo; la sección pasa a llamarse «Cómo se prepara la investigación» y conserva los criterios propios de la operación: audiencia, conceptos, orden de exposición y medidas. Los casos concretos de correcciones anteriores se redactan como criterios generales. «Ficha» deja de usarse: el informe se llama siempre visión estructurada y el texto que no sigue sus apartados, estudio. A pedido de Osmancito.
-
-29 de octubre de 2026: se explicita la ruta desde el Núcleo, el artículo público para lector cero, el orden de los estudios introductorios y la separación de redes, activos, aplicaciones y medidas. Se agregan comprobaciones de audiencia, comparabilidad y destino. Se corrige la definición de cadena de bloques para no atribuir ausencia de control a toda red. El curso conserva un recorrido, no una autorización de entregas automáticas. A pedido de Osmancito.
-
-30 de octubre de 2026: define «casa» y «módulo» en «Qué es y para qué sirve», porque el texto los usaba sin explicarlos. A pedido de Osmancito.
-
 © 2026 Osmancito
-

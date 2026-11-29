@@ -124,36 +124,4 @@ Antes de entregar una unidad se revisa entera, con la página montada:
 
 La entrega dice qué encontró la revisión y qué se corrigió.
 
-## Cambios
-
-8 de noviembre de 2026: se retira la declaración fija del lector cero que abría el texto, y el sitio pasa a llamarse «el hotel» en lugar de «la casa». A pedido de Osmancito.
-
-2 de noviembre de 2026: el punto 8 de «Decisiones de formato» aclara la excepción del filete: vale solo cuando un encabezado de parte ya marca el corte; si la obra no trae partes, la primera unidad lleva su filete como cualquier otra. A pedido de Osmancito.
-
-1 de noviembre de 2026: el puente y la glosa tratan de la obra y de su lectura, nunca del procedimiento que produjo la entrada, como la selección de párrafos o la forma en que un pasaje quedó en el destilado. Nace de una corrección a una glosa de La psicología del dinero que explicaba por escrito la tipografía de un fragmento. A pedido de Osmancito.
-
-30 de octubre de 2026: «tramo» queda solo para Cobertura Léxica y la lectura entre dos citas pasa a llamarse «trecho»; «sección» queda para la unidad fuente, «parte» para la división mayor que la reúne y «apartado» para Los Originales; «entrada» remite a la definición de Publicar una entrada; la regla de mayúsculas de los nombres se escribe sin el término inglés que usaba. El ejemplo del puente deja de nombrar un libro y una persona concretos y queda como método. Se quita la repetición del techo del quince por ciento de los puentes y se añade «Cuándo». La fecha de la versión anterior, 27 de octubre de 2026, que abría el archivo, pasa a esta sección porque la primera línea es solo el título. A pedido de Osmancito.
-
-27 de octubre de 2026: cada cita lleva su glosa, un comentario que acompaña y enriquece la lectura, del largo que necesite y sin cantidad fija de palabras. Se conserva el presupuesto de puentes. A pedido de Osmancito.
-
-27 de octubre de 2026: todas las remisiones pasan a Cobertura Léxica, descendiente directo del método anterior. Las notas históricas distinguen las reglas del predecesor de las del método vigente. A pedido de Osmancito.
-
-27 de octubre de 2026: Cobertura Léxica sustituye a su método predecesor como método aprobado. La selección usa párrafos enteros, con revisión previa de fuente y comprobación; los rótulos y el tejido siguen esa unidad. La cuota de párrafos manda sobre el ideal de palabras de citas. Se retira la exigencia del subtítulo con ranking de personas y cosas, y se quita ese subtítulo de White Noise por encargo expreso. No se recalculan selecciones publicadas ni se ejecuta todavía la prueba. A pedido de Osmancito.
-
-26 de octubre de 2026: se escribe lo que se busca (un destilado completo y no una lista de citas), para qué sirven las ganadoras (apoyos conectados, con holgura para los puentes y las glosas), que el destilado se hace entre las citas y que el esfuerzo de la selección debe ser proporcional a lo que aporta al destilado completo. No cambia ninguna regla de cálculo ni de selección. A pedido de Osmancito.
-
-25 de octubre de 2026: Elementos de Estilo rige todos los textos de la entrada (presentación, títulos, subtítulos, puentes, glosas y traducciones de las citas), no solo la presentación. Las traducciones se revisan respetando el sentido y la voz de la obra, sin recortarlas por brevedad, y Los Originales se conservan intactos. Rige para esta entrada y este módulo, no para otras producciones. Reformula el término de «Los documentos que usa» y la comprobación de «Estilo» en la revisión. A pedido de Osmancito.
-
-25 de octubre de 2026: se reformulan pasajes existentes. La presentación de la obra se escribe con Elementos de Estilo y se contrasta con su revisión, y solo ella: no los puentes ni las glosas. No lleva puente de cierre; el comienzo de cada parte lo marca su encabezado numerado, con el título en castellano. La presentación dice cómo se divide la obra, en lugar de cómo está armada. A pedido de Osmancito.
-
-25 de octubre de 2026: la entrada crece por entrega progresiva. Cada unidad terminada se añade como definitiva y puede revisarse y corregirse mientras se trabaja la siguiente; la presentación de la obra se escribe para el conjunto y no lleva estado de avance ni lista de unidades. Se reformulan el término «Entrada», el primer paso de «El orden del trabajo» y el paso de entrega, sin añadir reglas nuevas. No cambia el método de selección ni el contenido de la presentación. A pedido de Osmancito.
-
-25 de octubre de 2026: cada unidad, cuando la entrada trabaja varias, abre con un subtítulo, la lista de los nombres que más pesan en ella separados por comas, justo debajo de su título y antes del dibujo. Lleva su propia clase, `subtitulo`, en itálicas, con el color de la glosa. Los Originales va por unidad con su título y sin esa línea. La revisión de cobertura añade que cada nombre del subtítulo debe aparecer de forma comprensible en una cita o en un puente de la unidad; si falta, se cubre en el puente. No cambia el método de selección ni el cálculo. A pedido de Osmancito.
-
-25 de octubre de 2026: «El orden del trabajo» gana un primer paso: la presentación de la obra y la descripción de la página con sus etiquetas se escriben una sola vez, al abrir la entrada, antes de trabajar la primera unidad. Los demás pasos pasan a numerarse del 2 al 8 sin cambiar su contenido. No cambia el método de selección ni el contenido de la presentación y la descripción, que siguen como fija el punto 6 de «Decisiones de formato». A pedido de Osmancito.
-
-25 de octubre de 2026: nace este documento con las partes del método predecesor de Cobertura Léxica que no son puntuar ni seleccionar: la unidad fuente, el tejido, los puentes y las glosas, las decisiones de formato (incluido el dibujo de cada unidad), la revisión antes de entregar y la declaración del lector cero. Se mudan sin cambiar su contenido. Los cambios anteriores se conservan en el historial de versiones del repositorio; la referencia vigente es Cobertura Léxica. A pedido de Osmancito.
-
-30 de octubre de 2026: define «módulo», «repositorio» y las etiquetas og donde aparecen por primera vez. A pedido de Osmancito.
-
 © 2026 Osmancito

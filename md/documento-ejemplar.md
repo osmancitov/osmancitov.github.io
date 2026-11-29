@@ -28,9 +28,3 @@ Las condiciones de un documento ejemplar se pueden comprobar en este texto, cada
 1. **Describir su forma.** «Qué es y para qué sirve» define el documento ejemplar; «La necesidad» dice qué falta cuando una regla no se aplica a sí misma y «Lo que se gana» dice para qué sirve que sí se aplique.
 2. **Mostrar esa forma dentro del texto.** Este texto es un documento que describe una forma y se gobierna con ella: su regla es la definición del comienzo y su realización es el texto entero, que no se reserva excepciones.
 3. **Permitir el contraste sin salir.** Esta sección junta las condiciones y sus lugares: la definición está al comienzo, la descripción en «La necesidad» y «Lo que se gana» y el examen aquí. Quien lee no necesita abrir nada más.
-
-## Cambios
-
-8 de noviembre de 2026: se retira la declaración fija del lector cero que abría el texto, y el sitio pasa a llamarse «el hotel» en lugar de «la casa». A pedido de Osmancito.
-
-30 de octubre de 2026: el Documento Ejemplar pasa a tener la forma de un módulo: declaración del lector cero, «Qué es y para qué sirve» y «Cuándo». La necesidad, lo que se gana y su propio examen no cambian. A pedido de Osmancito.

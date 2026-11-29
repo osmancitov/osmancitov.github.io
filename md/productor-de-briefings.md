@@ -98,21 +98,4 @@ Antes de enviarse, el briefing pasa esta revisión entera, con el texto a la vis
 3. No publica el briefing en el sitio: lo entrega por el canal acordado, sin tocar las páginas ni sus archivos.
 4. Si la entrega es por correo, no usa texto plano ni adjuntos en lugar del cuerpo: el correo en formato rico es el briefing mismo.
 
-## Cambios
-
-26 de noviembre de 2026: la forma habitual pasa a título de unas siete palabras, entradilla de unas veinte que entrega la conclusión sin repetir el título y cuerpo de setenta a cien que explica su fundamento. Se documenta el contraste entre lo que el texto induce a entender y lo que sostienen los hechos y las condiciones, sin buscar desmentidos por sistema. La pieza breve va al canal acordado; el informe detallado queda para pedidos expresos. Se ajustan los pasos y la revisión sin rehacer entregas anteriores. A pedido de Osmancito.
-
-16 de noviembre de 2026: los briefings dejan de llevar ilustraciones; los otros proyectos conservan sus reglas de imagen. Después de confirmar la entrega y revisar el correo recibido, la edición original pasa a la papelera, sin aplicación retroactiva ni borrado definitivo por la asistente. A pedido de Osmancito.
-
-11 de noviembre de 2026: la glosa pasa a sostener el desarrollo del briefing. La edición fija los asuntos que se cubren, pero el hecho o el tema gobierna la investigación, con fuentes propias, contraste y distinción entre datos, atribuciones e interpretación. La glosa separada queda solo para referencias complementarias, sin repetir el desarrollo. Se conservan la entrega por edición autorizada y las condiciones del correo. A pedido de Osmancito.
-
-11 de noviembre de 2026: el briefing gana el apartado «Posibles efectos sobre los activos», entre el desarrollo con su glosa y «Ideas para Destilería»: explica qué activos podrían verse afectados y por qué, o dice que no hay relación fundada, sin predecir precios, sin recomendar operar y sin nombrar la plataforma donde se compran. Se define «activo» y la revisión gana su punto 4. A pedido de Osmancito.
-
-8 de noviembre de 2026: se retira la declaración fija del lector cero que abría el texto, y el sitio pasa a llamarse «el hotel» en lugar de «la casa». A pedido de Osmancito.
-
-2 de noviembre de 2026: el briefing se envía en formato rico, con la imagen en línea, enlaces con nombre y sin archivos adjuntos aparte que sustituyan al cuerpo; se mira el correo recibido antes de dar el trabajo por entregado, el paso de enviar se parte en cuatro acciones, se definen el enlace con nombre, el Núcleo, el 10/10 y Elementos de Estilo, y la revisión incluye Elementos de Estilo, el formato rico y el 10/10 del Núcleo. A pedido de Osmancito.
-30 de octubre de 2026: la declaración del lector cero pasa a nombrar «este texto» en lugar de «este procedimiento», igual que todos los módulos, porque no todo módulo es un procedimiento. A pedido de Osmancito.
-
-30 de octubre de 2026: define «casa» y «módulo» en «Qué es y para qué sirve», porque el texto los usaba sin explicarlos. A pedido de Osmancito.
-
 © 2026 Osmancito

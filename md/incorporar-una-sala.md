@@ -59,16 +59,4 @@ La revisión dice qué encontró y qué se corrigió.
 3. No fija una regla para el contenido de las entradas de la sala: cada sala puede tener su propio procedimiento de publicación.
 4. No convierte dudas en reglas: lo que quede por decidir se anota como pregunta para el autor.
 
-## Cambios
-
-11 de noviembre de 2026: la página de la sala deja de prescribir la puerta enlazada al repositorio en GitHub; la puerta va sin enlace, como ya quedó en las ocho salas el 1 de noviembre. A pedido de Osmancito.
-
-8 de noviembre de 2026: se retira la declaración fija del lector cero que abría el texto, y el sitio pasa a llamarse «el hotel» en lugar de «la casa». A pedido de Osmancito.
-
-1 de noviembre de 2026: la firma de los commits deja de repetirse aquí; la regla queda una sola vez en el hotel, en el Núcleo. A pedido de Osmancito.
-
-30 de octubre de 2026: el paso 5 dice que la puerta es la excepción a la regla de imágenes del Pintor de Imágenes, que ahora la recoge, en lugar de decir que el Pintor la deja fuera. A pedido de Osmancito.
-
-30 de octubre de 2026: define «módulo» en «Qué es y para qué sirve», porque el título «Lo que este módulo no hace» lo usaba sin explicarlo. A pedido de Osmancito.
-
 © 2026 Osmancito

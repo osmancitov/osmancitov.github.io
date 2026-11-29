@@ -96,7 +96,3 @@ La revisión posterior completa lo que la previsión inicial no podía resolver.
 ## Su propio examen
 
 Este documento reúne el criterio común una sola vez y desarrolla sus consecuencias por temas. El caso del graficador muestra cómo aplicarlo sin imponer una implementación concreta. La revisión permite contrastar lo construido con esos criterios. El texto no incorpora una programación periódica de revisiones ni repite reglas de otros trabajos.
-
-## Cambios
-
-21 de noviembre de 2026: se incorpora el criterio de comunicación corta y clara del Núcleo al diseño y la revisión de mensajes, sin cambiar responsabilidades ni mecanismos. A pedido de Osmancito.

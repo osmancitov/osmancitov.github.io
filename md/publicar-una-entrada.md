@@ -115,25 +115,3 @@ Antes de publicar se comprueba:
 7. **Estilo.** La página enlaza `base.css` y no lleva estilo propio.
 8. **Dominio Cero.** Cada palabra del texto tiene el significado del diccionario o una definición en su primera aparición.
 9. **Página publicada.** Después de subir los cambios, la dirección de la entrada abre y muestra la página.
-
-## Cambios
-
-11 de noviembre de 2026: la descripción de la entrada queda en dos textos: la descripción de la tarjeta, de 100 caracteres como máximo e igual en la cabecera y en la tarjeta, y la descripción de la lista de la sala, que es otro texto, sin ese límite, y presenta la entrada a quien llega sin conocerla. A pedido de Osmancito.
-
-8 de noviembre de 2026: se retira la declaración fija del lector cero que abría el texto, y el sitio pasa a llamarse «el hotel» en lugar de «la casa». A pedido de Osmancito.
-
-1 de noviembre de 2026: la regla de mayúsculas del título se corrige el mismo día en que entró: deja el uso inglés, mayúscula inicial en cada palabra, y pasa al criterio del castellano que fija la RAE, con cada lengua conservando el suyo. A pedido de Osmancito.
-
-1 de noviembre de 2026: el título dentro de la página gana su regla de mayúsculas: mayúscula inicial en cada palabra, salvo artículos, preposiciones y conjunciones, con la primera palabra siempre en mayúscula; la revisión la comprueba. A pedido de Osmancito.
-
-1 de noviembre de 2026: «La firma del cambio» y su punto de revisión se retiran el mismo día: la regla de identidad de commits queda una sola vez en el hotel, simplificada, en el Núcleo. A pedido de Osmancito.
-
-1 de noviembre de 2026: la entrada gana «La firma del cambio»: todo cambio se sube firmado con el correo personal de Osmancito como autor y como committer, el editor web de GitHub queda fuera como camino de publicación y la firma se comprueba en GitHub antes de dar el trabajo por hecho. La revisión gana su punto 10. A pedido de Osmancito.
-
-30 de octubre de 2026: el texto pasa a tener la forma de un módulo: declaración del lector cero, «Qué es y para qué sirve», «Cuándo» y «Revisión antes de entregar». El contenido de la entrada no cambia. A pedido de Osmancito.
-
-25 de octubre de 2026: el título de la pestaña vuelve a llevar un punto medio y el nombre del repositorio, ahora en forma editorial (mayúscula inicial en cada palabra, seguido de «Osmancito»: «Destilería Osmancito», «Journal Osmancito»). El título de la tarjeta sigue siendo solo el título dentro de la página. Sustituye el cambio siguiente en lo que toca a la pestaña. A pedido de Osmancito.
-
-25 de octubre de 2026: el título de la pestaña y el de la tarjeta dejan de llevar, después del título de la página, un punto medio y el nombre del repositorio. Ahora son solo el título dentro de la página. A pedido de Osmancito.
-
-30 de octubre de 2026: define «módulo» y «sala» antes de «Cuándo», porque el texto los usaba sin explicarlos. A pedido de Osmancito.

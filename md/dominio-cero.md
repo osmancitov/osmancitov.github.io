@@ -55,17 +55,3 @@ Este módulo fija una forma de hacer algo, escribir un texto, y por eso es un do
 1. **Describir su forma.** «Qué es y para qué sirve» define el dominio cero y «Cómo se construye el texto» fija cómo se escribe y «Revisión antes de entregar» lo enuncia en siete comprobaciones.
 2. **Mostrar esa forma dentro del texto.** Cada término propio de este texto, hotel, módulo y dominio cero, se define en su primera aparición; las demás palabras tienen el significado del diccionario.
 3. **Permitir el contraste sin salir.** Esta sección junta las condiciones y sus lugares, y todo lo necesario para contrastar está en este texto.
-
-## Cambios
-
-25 de noviembre de 2026: la base gana dos precisiones, que salieron de documentar el Observatorio Bursátil. Una remisión a otro documento amplía y no sustituye lo que el lector necesita. Cada paso que el texto manda ejecutar indica su resultado esperado, y el autor comprueba el procedimiento antes de entregar. Gana el punto 8 y el nuevo punto 9 de «Cómo se construye el texto». A pedido de Osmancito.
-
-8 de noviembre de 2026: se retira la declaración fija del lector cero que abría el texto y la salvedad que la exceptuaba de la regla de no anunciar, en el punto 7 de «Cómo se construye el texto». El sitio pasa a llamarse «el hotel» en lugar de «la casa». A pedido de Osmancito.
-
-1 de noviembre de 2026: la base gana la autocontención frente a la promesa. Lo que el texto ofrece lo entrega en el momento del escrito; una promesa no está contenida en ese momento, sino que deja parte de la entrega para un después, como una deuda fuera del texto. Ganan el punto 8 de «Cómo se construye el texto» y la comprobación 7 de «Revisión antes de entregar», y su propio examen cuenta ahora siete comprobaciones. La misma pauta salió el mismo día de Elementos de Estilo, que no repite la base. A pedido de Osmancito.
-
-1 de noviembre de 2026: la base se aplica sin anunciarse. Una producción explica lo que hace falta y no dice que explica, ni para quién escribe, ni lo que su lector no sabe; la claridad queda en la escritura, no en una frase que la anuncie. Lo que un módulo dice como regla, incluida la declaración del lector cero, no es anuncio. Gana el punto 7 de «Cómo se construye el texto» y la comprobación 6 de «Revisión antes de entregar». A pedido de Osmancito.
-
-30 de octubre de 2026: el Dominio Cero pasa a ser la base común de escritura: además de las palabras, fija que cada idea necesaria se explica antes de usarse, desde donde está el lector, sin lecciones ni preguntas previas del autor. Gana «Cómo se construye el texto» y dos comprobaciones. Los demás módulos no repiten esta regla. A pedido de Osmancito.
-
-30 de octubre de 2026: el Dominio Cero pasa a tener la forma de un módulo: declaración del lector cero, «Qué es y para qué sirve», «Cuándo», revisión y su propio examen. La regla y su fundamento no cambian. A pedido de Osmancito.

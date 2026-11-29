@@ -64,19 +64,4 @@ Antes de entregar la lista se comprueba, con la respuesta de la API a la vista:
 9. **Proporciones de la misma consulta.** Los recuentos de los tres grupos suman el total de pares filtrados, y cada porcentaje usa ese total como denominador. Las proporciones y las listas salen de la misma consulta.
 10. **Formato breve.** Si se publica, la página sigue la entrada de referencia, sin reponer los bloques retirados ni activar actualizaciones automáticas. Los archivos md y html dicen lo mismo.
 
-## Cambios
-
-13 de noviembre de 2026: las tablas de la publicación muestran la columna **Activo** con el nombre sin el sufijo USDT, y la sección «Fuentes» gana una aclaración breve sobre USDT como aproximación al dólar. El par completo sigue en los datos de trabajo. Cambia «Formato de la publicación». A pedido de Osmancito.
-
-13 de noviembre de 2026: la publicación depurada queda como referencia de formato. Se añaden las proporciones de los tres grupos sobre la misma consulta, junto a sus recuentos, sin activar una ejecución automática. La sección por capitalización sigue fuera del procedimiento hasta resolver su cálculo y sus fuentes. A pedido de Osmancito.
-
-13 de noviembre de 2026: la rutina ordena por la variación que entrega la API sin redondearla y presenta cada variación con sus tres decimales. Los neutros son los pares con variación publicada `0.000`, que es cero con esa precisión y no prueba que el precio no se haya movido. Cambian los pasos 5 del procedimiento y 3 a 5 de la rutina, y los puntos 4, 7 y 8 de «Revisión antes de entregar». A pedido de Osmancito.
-
-13 de noviembre de 2026: el módulo gana la rutina de gainers y losers: la lista completa sin pares en `BREAK`, la comparación con el registro de `osmancitov/tesoreria`, y la presentación en tres zonas (diez *gainers*, neutros, diez *losers*) con la posición de cada par en la lista completa. El desempate de pares con igual variación es el orden alfabético del símbolo. Cambian «Qué es y para qué sirve», «Cuándo», el paso 6, y ganan la sección de la rutina y tres puntos de «Revisión antes de entregar». A pedido de Osmancito.
-
-13 de noviembre de 2026: el procedimiento excluye solo los pares en `BREAK`, no todo lo que no sea `TRADING`: la documentación de Binance dice que solo `BREAK` deja de generar datos de mercado, y no hay base para descartar por inútiles los demás estados. Gana el paso 4, que manda avisar al autor si aparece otro estado; cambian el paso 3, la nota sobre los pares en `BREAK` y el punto 3 de «Revisión antes de entregar». A pedido de Osmancito.
-
-13 de noviembre de 2026: el procedimiento excluye los pares en `BREAK` al consultar la lista de 24 horas: la cruza con el catálogo de pares (`exchangeInfo`) y conserva solo los `TRADING`, porque esos pares devuelven operaciones antiguas bajo fechas recientes. Gana el paso 3, la nota sobre los pares en `BREAK` y el punto 3 de «Revisión antes de entregar». A pedido de Osmancito.
-
 © 2026 Osmancito
-

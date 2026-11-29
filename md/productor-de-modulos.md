@@ -94,17 +94,3 @@ La revisión dice qué encontró y qué se corrigió.
 2. Lo que entra queda instituido y se cumple.
 3. Lo que sigue en duda queda fuera, anotado como pregunta para él.
 4. El módulo vive como un solo archivo de texto con marcas simples en la carpeta `md`. A diferencia de las páginas que el hotel publica, que llevan dos archivos gemelos que dicen lo mismo y cambian siempre juntos, el módulo no lleva página gemela.
-
-## Cambios
-
-8 de noviembre de 2026: la forma deja de exigir la declaración fija del lector cero como apertura de todo módulo; «Qué es y para qué sirve» pasa a ser la segunda parte de la forma y manda abrir con el tema del módulo, con las definiciones previas en una sección propia o en la primera aparición de cada término. El sitio pasa a llamarse «el hotel» en lugar de «la casa». A pedido de Osmancito.
-
-1 de noviembre de 2026: la firma de los commits deja de repetirse aquí; la regla queda una sola vez en el hotel, en el Núcleo. A pedido de Osmancito.
-
-30 de octubre de 2026: la definición de dominio cero que da este módulo sigue la del Dominio Cero, que ahora incluye las ideas necesarias además de las palabras. No cambia ninguna regla de este módulo. A pedido de Osmancito.
-
-30 de octubre de 2026: la revisión incluye Elementos de Estilo, que el Núcleo exige al texto de todo módulo. A pedido de Osmancito.
-
-30 de octubre de 2026: todo documento de la carpeta `md` pasa a ser un módulo, el Núcleo, el Dominio Cero y el Documento Ejemplar incluidos; se define el módulo como regla o trabajo escrito. La forma exige el título sin fecha delante, la declaración del lector cero nombra «este texto» en lugar de «este procedimiento», y «Cuándo» y «Revisión antes de entregar» alcanzan a los módulos que fijan una regla o una forma. Un encabezado con otro nombre que cumple la misma función no se corrige. Se añade cuándo se revisa un módulo ya escrito. A pedido de Osmancito.
-
-30 de octubre de 2026: explica que la carpeta `md` guarda textos con marcas simples. A pedido de Osmancito.

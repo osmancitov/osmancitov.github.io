@@ -112,16 +112,4 @@ Antes de entregar un pedido de pintura o una imagen se comprueba:
 6. **Imagen.** Se mira la imagen final: la etiqueta se lee entera y el archivo es un JPG al 75 % sin recortar ni redimensionar, salvo la excepción de las puertas.
 7. **Dominio Cero.** Cada palabra del pedido tiene el significado del diccionario o una definición en su primera aparición.
 
-## Cambios
-
-16 de noviembre de 2026: el Productor de Briefings deja de usar este módulo porque sus entregas van sin ilustraciones. Los demás proyectos conservan sus reglas de imagen. A pedido de Osmancito.
-
-11 de noviembre de 2026: se añade a la lista de estilos el 53, Ilustración editorial cálida, junto a los pintores y sin quitar ni cambiar ninguno. A pedido de Osmancito.
-
-8 de noviembre de 2026: se retira la declaración fija del lector cero que abría el texto, y el sitio pasa a llamarse «el hotel» en lugar de «la casa». A pedido de Osmancito.
-
-30 de octubre de 2026: el texto pasa a tener la forma de un módulo: declaración del lector cero, «Qué es y para qué sirve» con sus términos definidos, «Cuándo» y «Revisión antes de entregar». Habla de manera impersonal, nombra el pedido de pintura con un solo nombre, dice qué módulos lo usan y no solo la Destilería, y fija la excepción de las puertas de las salas, que Incorporar una sala ya remitía a este texto sin que estuviera escrita aquí. La fecha de la versión anterior, 21 de octubre de 2026, que abría el archivo, pasa a esta sección porque la primera línea es solo el título. A pedido de Osmancito.
-
-30 de octubre de 2026: define «casa», «módulo», «sala» y «repositorio» en «Qué es y para qué sirve», porque el texto los usaba sin explicarlos. A pedido de Osmancito.
-
 © 2026 Osmancito
