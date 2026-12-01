@@ -208,3 +208,8 @@ span.glosa {
 .tabla td:nth-child(2) {
   text-align: left;
 }
+
+
+.pendiente {
+  color: #9da7b3;
+}
