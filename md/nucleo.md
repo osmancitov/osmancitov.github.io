@@ -6,9 +6,9 @@ El **sitio** es el Hotel Osmancito, el conjunto de páginas publicadas bajo la d
 
 ## Qué es y para qué sirve
 
-El Núcleo es el módulo que ordena los demás módulos: dice cuáles hay, qué trabajo fija cada uno y por dónde empieza cualquier producción escrita del hotel, para que las reglas del sitio se lean desde un solo lugar. Hace tres trabajos:
+El Núcleo es el módulo que ordena los demás módulos: dice cuáles hay, qué trabajo fija cada uno y por dónde empieza cualquier trabajo del hotel, para que las reglas del sitio se lean desde un solo lugar. Hace tres trabajos:
 
-1. Es el punto de partida de toda producción escrita del hotel.
+1. Es el punto de partida de todo trabajo del hotel.
 2. Fija qué documentos cumple cada módulo y cuándo se comprueba.
 3. Lista los módulos, con el nombre exacto de cada uno, dónde está, para qué sirve, cuándo se aplica y qué otros módulos hay que abrir junto con él.
 
@@ -18,13 +18,17 @@ Los módulos viven en la carpeta `md` del repositorio base y cada entrada enlaza
 
 ## Cuándo
 
-Al comenzar toda producción escrita del hotel, todo trabajo de programación o cualquier otro encargo al que el autor aplique el Núcleo. También cuando un módulo nace, cambia de nombre o cambia de carpeta, para anotarlo en la lista, y cuando cambia el Núcleo, el Productor de Módulos, el Dominio Cero o el Documento Ejemplar, para revisar el conjunto como dice «Qué cumple cada módulo».
+Al comenzar cualquier trabajo: escritura, programación, investigación o un encargo de otra clase. También cuando un módulo nace, cambia de nombre o cambia de carpeta, para anotarlo en la lista, y cuando cambia el Núcleo, el Productor de Módulos, el Dominio Cero o el Documento Ejemplar, para revisar el conjunto como dice «Qué cumple cada módulo».
+
+## Leer el Núcleo al empezar
+
+Es la regla dura, la que no admite excepción: antes de empezar un trabajo, la asistente lee este Núcleo entero en su archivo de GitHub, no un recuerdo de él. Lo lee además una vez al día, temprano, antes del primer trabajo del día, y otra vez al reanudar un trabajo después de una pausa y cuando el encargo cambia de tema. La asistente pierde la memoria entre una conversación y otra, y lo escrito aquí es lo único que le dice quién es, qué hace y por dónde entra cada trabajo. Leerlo no es cumplirlo: el trabajo sigue el camino que «Los módulos del hotel» marca para su clase, y antes de entregar se contrasta el resultado.
 
 ## Cómo se cumple el Núcleo
 
 **Cumplir** es aplicar las instrucciones que corresponden, comprobar el resultado y corregir lo que no cumpla antes de dar el encargo por terminado.
 
-**Aplicación.** La preparación de toda producción escrita del hotel y de todo trabajo de programación empieza en este Núcleo. El destino y el alcance los fija el encargo; elegir los documentos no cambia lo que el autor pidió. Quien lo recibe debe seguir el procedimiento de selección, lectura, aplicación y revisión de los documentos correspondientes.
+**Aplicación.** Todo trabajo empieza en este Núcleo. El destino y el alcance los fija el encargo; elegir los documentos no cambia lo que el autor pidió. Quien lo recibe debe seguir el procedimiento de selección, lectura, aplicación y revisión de los documentos correspondientes.
 
 1. Leer este Núcleo vigente, completo, en su archivo de GitHub.
 2. Identificar qué se pide hacer y elegir los documentos cuyo «Cuándo se aplica» cubre el encargo, junto con los que cada uno «Necesita». Un encargo puede requerir varios. Si ninguno lo cubre, se aplican los generales que valgan, como el Dominio Cero para todo texto que se publica, y se señala el hueco si impide seguir.
@@ -43,6 +47,24 @@ Los nombres, mensajes y reportes expresan directamente la acción, el estado o e
 Un avance se distingue de un resultado. La brevedad conserva los errores, los cambios importantes, las dudas y cualquier decisión que requiera el autor. «Buscando cambios…» indica trabajo en curso; «Sin cambios» indica que terminó sin novedades.
 
 Este criterio se aplica a los textos de los módulos y a los mensajes de los programas. Al revisar una entrega se comprueba que pueda entenderse sin descifrar frases de trámite.
+
+## Los números
+
+La cifra que va dentro de la prosa no se lee: el ojo la salta y el dato se pierde. Por eso toda cifra que haya que operar o comprobar va en un bloque aparte, que es un grupo de líneas fuera de la prosa, debajo del texto que la anuncia, con un paso de la cuenta por línea y las líneas cortas, para que quepan en la pantalla angosta de un teléfono. No se usan tablas, porque sus columnas se rompen en esa pantalla. En la prosa queda solo la cifra redondeada que se lee de corrido, como «subió dos puntos».
+
+Vale para todo texto del hotel que lleve cifras: módulos, investigaciones, informes y mensajes de los programas.
+
+El bloque lleva una cuenta debajo de otra, en el orden en que se usan. Aquí, un saldo que pasa de un mes al siguiente:
+
+```
+Enero
+1.240,00 → 980,50
+-259,50
+
+Febrero
+980,50 → 1.320,00
++339,50
+```
 
 ## Qué es un 10/10
 
@@ -307,11 +329,11 @@ También se le ha llamado: «radiografía».
 
 [Esta misma página](#núcleo)
 
-Fija lo que se cumple en los encargos a los que el autor lo aplica, qué documentos cumple cada módulo y cuándo se comprueba, y lista los módulos que gobiernan el sitio: el nombre exacto de cada uno, dónde está, para qué sirve, cuándo se aplica y qué otros módulos hay que abrir junto con él. Está en la carpeta `md` del repositorio base, `osmancitov.github.io`.
+Fija lo que se cumple en todo encargo, qué documentos cumple cada módulo y cuándo se comprueba, y lista los módulos que gobiernan el sitio: el nombre exacto de cada uno, dónde está, para qué sirve, cuándo se aplica y qué otros módulos hay que abrir junto con él. Está en la carpeta `md` del repositorio base, `osmancitov.github.io`.
 
 También se le ha llamado: «el Núcleo», «el índice de documentos», «indice-de-documentos.md» (su nombre anterior).
 
-**Cuándo se aplica:** al comenzar toda producción escrita del hotel, todo trabajo de programación o cualquier otro encargo al que el autor aplique el Núcleo, cuando un módulo nace, cambia de nombre o cambia de carpeta, para anotarlo, y cuando cambia uno de los cuatro documentos que todos cumplen, para revisar el conjunto.
+**Cuándo se aplica:** al comenzar cualquier trabajo, cuando un módulo nace, cambia de nombre o cambia de carpeta, para anotarlo, y cuando cambia uno de los cuatro documentos que todos cumplen, para revisar el conjunto.
 
 **Necesita:** ningún otro módulo para consultarlo. Para corregirlo se abren los documentos del punto 4 de «Cómo se usa la lista».
 
@@ -326,6 +348,6 @@ También se le ha llamado: «el Núcleo», «el índice de documentos», «indic
 
 El Núcleo fija una forma de hacer algo, cumplir un encargo, y es un módulo: tiene que cumplir lo que fija, como cualquier otro.
 
-1. **Describir su forma.** «Cómo se cumple el Núcleo» dice qué es cumplir y los cinco pasos, «Qué es un 10/10» dice cuándo una entrega merece esa nota, y «Qué cumple cada módulo» dice qué documentos cumple cada módulo y cuándo se comprueba.
+1. **Describir su forma.** «Leer el Núcleo al empezar» dice con qué empieza el trabajo, «Cómo se cumple el Núcleo» dice qué es cumplir y los cinco pasos, «Qué es un 10/10» dice cuándo una entrega merece esa nota, y «Qué cumple cada módulo» dice qué documentos cumple cada módulo y cuándo se comprueba.
 2. **Mostrar esa forma dentro del texto.** Cada entrada de la lista dice cuándo se aplica su módulo y qué necesita, que es lo que el paso 2 manda elegir, y la entrada del propio Núcleo está escrita igual. El Núcleo tiene la forma de un módulo: el título, el «Glosario», «Qué es y para qué sirve» con los términos definidos antes de usarse, «Cuándo», el cuerpo, y este examen. El Núcleo se corrige con la misma forma: se lee vigente antes de tocarlo, se abren los documentos del punto 4 de «Cómo se usa la lista» y, antes de entregar, se contrasta con este examen.
 3. **Permitir el contraste sin salir.** Esta sección junta las condiciones y sus lugares: la forma está en «Cómo se cumple el Núcleo» y en «Qué cumple cada módulo», su realización en la lista y en la entrada del Núcleo, y el examen aquí.
