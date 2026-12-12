@@ -83,6 +83,7 @@ Antes de publicar, se comprueba con la entrada a la vista:
 8. **Archivos.** El md y el html dicen lo mismo, los nombres llevan la fecha en seis cifras, la página lleva sus etiquetas og y la hoja de estilos común, y la lista del README y la de `capilla.html` llevan la entrada arriba.
 9. **Dominio Cero.** Cada palabra del texto tiene el significado del diccionario o una definición en su primera aparición.
 10. **Página publicada.** Después de subir los cambios, la dirección de la entrada abre y muestra la entrada completa, con sus imágenes.
+11. **Mensaje de la mañana.** El mensaje lleva el enlace de la entrada primero y dentro de su texto, un renglón en blanco entre cada parte, los saludos en cursiva y no en negrita, y el cierre, como fija «El mensaje de la mañana».
 
 ## Publicar
 
