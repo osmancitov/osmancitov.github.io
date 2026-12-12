@@ -36,6 +36,39 @@ Los nombres llevan la fecha de la entrada en seis cifras: dos para el año (las 
 
 La página html lleva sus **etiquetas og**, que son los datos de la cabecera que dicen cómo se ve la tarjeta cuando alguien comparte el enlace: su título, su descripción y su imagen. La imagen de la tarjeta es la primera imagen de la entrada. La apariencia la da la **hoja de estilos** común del sitio, el archivo `base.css`, que define colores, letras y espacios de todas las páginas; ninguna página lleva estilos propios que la contradigan.
 
+## El mensaje de la mañana
+
+El **mensaje de la mañana** es el texto que se deja cada día en WhatsApp, el servicio de mensajes del teléfono, listo para que Osmancito lo copie y lo mande a su familia. Se deja hacia las 06:00 UTC-4, después de que la entrada esté publicada. Es un solo mensaje. Osmancito añade en él las **líneas centrales**, que son fragmentos breves que él escoge de la lectura del día y coloca entre los saludos.
+
+El mensaje lleva sus partes en este orden, y cada parte va separada de la siguiente por un renglón en blanco:
+
+1. **El enlace de la entrada**, primero y dentro del texto del mensaje. Va primero para que WhatsApp dibuje la **tarjeta**, que es el recuadro con el título, la descripción y la imagen de la página que el servicio arma con un enlace, y no repita la dirección escrita en el mensaje.
+2. **El sol**: ☀️.
+3. **El saludo de apertura**: «¡Buenos días!».
+4. **El saludo del día**: «¡Feliz sábado 12 de diciembre!», con el día de la semana, el día del mes y el mes.
+5. **El saludo de la fiesta o de la memoria**, cuando el día tenga una: «¡Feliz día de …!» para la fiesta del día y «¡Feliz memoria de san …!» para la memoria opcional. Es la misma regla de saludo que fija «La entrada».
+6. **El cierre**: 🙋‍♂️.
+
+Cuando el día no tenga fiesta ni memoria, el mensaje lleva sus demás partes en el mismo orden.
+
+Los saludos del mensaje van en **cursiva**, que en WhatsApp se escribe con un guion bajo antes y otro después del texto, y no en negrita.
+
+El mensaje del 12 de diciembre de 2026 queda así:
+
+```
+https://osmancitov.github.io/capilla/html/261212_vengo-a-vivir-en-medio-de-ti.html
+
+☀️
+
+_¡Buenos días!_
+
+_¡Feliz sábado 12 de diciembre!_
+
+_¡Feliz día de Nuestra Señora de Guadalupe!_
+
+🙋‍♂️
+```
+
 ## Revisión antes de entregar
 
 Antes de publicar, se comprueba con la entrada a la vista:
