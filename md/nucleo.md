@@ -36,7 +36,7 @@ Es la regla dura, la que no admite excepción: antes de empezar un trabajo, la a
 4. Hacer el encargo siguiendo esos documentos. Cada documento gobierna su tema; si dos se contradicen, manda el de su propio tema. Preguntar solo si falta un dato indispensable o hay una contradicción que no se resuelve así.
 5. Antes de entregar o publicar, contrastar el resultado con la revisión que pide cada documento aplicado, corregir lo que falle y mencionar al entregar los hallazgos relevantes.
 
-**Firma de los commits.** Todo commit en un repositorio de osmancitov se firma con el correo personal de Osmancito como autor. No se usan correos inventados, de terceros ni identidades de herramientas: un commit es trabajo hecho por encargo suyo y así debe aparecer en el historial y en la lista de contribuyentes.
+**Firma de los commits.** El autor de todo commit es Osmancito, con su correo personal. El committer da igual: puede ser GitHub si se hace desde la web, o la herramienta que se use.
 
 **Limpieza y documentación.** Al actualizar la documentación se incorporan los cambios recientes y se retiran las instrucciones, descripciones y referencias que hayan quedado obsoletas: los documentos describen únicamente el funcionamiento vigente, como una receta completa para construir lo que existe hoy, sin mezclar etapas anteriores. No llevan registro de cambios; la historia queda en el historial de Git. La limpieza incluye el código, los archivos y los recursos que ya no se usan: se comprueban sus dependencias antes de retirarlos y se retiran con su documentación.
 
