@@ -38,8 +38,6 @@ Es la regla dura, la que no admite excepción: antes de empezar un trabajo, la a
 
 **Firma de los commits.** El autor de todo commit es Osmancito, con su correo personal. El committer da igual: puede ser GitHub si se hace desde la web, o la herramienta que se use.
 
-**La regla 55 quedó obsoleta.** Donde aparezca «regla 55» o «identidad de commits», vale lo que dice «Firma de los commits»: el autor es Osmancito con su correo personal, y el committer da igual.
-
 **Limpieza y documentación.** Al actualizar la documentación se incorporan los cambios recientes y se retiran las instrucciones, descripciones y referencias que hayan quedado obsoletas: los documentos describen únicamente el funcionamiento vigente, como una receta completa para construir lo que existe hoy, sin mezclar etapas anteriores. No llevan registro de cambios; la historia queda en el historial de Git. La limpieza incluye el código, los archivos y los recursos que ya no se usan: se comprueban sus dependencias antes de retirarlos y se retiran con su documentación.
 
 ## Comunicación corta y clara
