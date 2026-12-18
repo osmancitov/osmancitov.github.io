@@ -281,7 +281,7 @@ Es el método aprobado para seleccionar párrafos enteros por cobertura de vocab
 
 [Abrir documento](https://github.com/osmancitov/osmancitov.github.io/blob/main/md/productor-de-briefings.md)
 
-Lee una publicación recibida por correo e investiga lo que cuenta con fuentes propias y contraste. La forma habitual es una pieza breve: título de unas siete palabras, entradilla de unas veinte que entrega la conclusión sin repetir el título y cuerpo de setenta a cien que explica su fundamento. Distingue lo que el texto induce a entender de lo que sostienen los hechos y las condiciones, sin buscar desmentidos por sistema. Va sin ilustraciones al canal acordado; el informe detallado queda para pedidos expresos. Conserva el alcance y la repetición autorizados. Tras comprobar y revisar la entrega, mueve la edición original a la papelera, sin borrado definitivo por la asistente.
+Lee una publicación recibida por correo e investiga lo que cuenta con fuentes propias y contraste. La forma habitual es una pieza breve: título de unas siete palabras, introducción de una línea y sin cifras que dice de qué va la pieza y qué significa, entradilla de unas veinte que entrega la conclusión sin repetir el título y cuerpo de setenta a cien que explica su fundamento. Distingue lo que el texto induce a entender de lo que sostienen los hechos y las condiciones, sin buscar desmentidos por sistema. Va sin ilustraciones al canal acordado; el informe detallado queda para pedidos expresos. Conserva el alcance y la repetición autorizados. Tras comprobar y revisar la entrega, mueve la edición original a la papelera, sin borrado definitivo por la asistente.
 
 También se le ha llamado: «productor de briefings».
 
