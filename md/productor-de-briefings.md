@@ -14,13 +14,14 @@ No tiene horario. Se hace cuando el autor lo pide, sobre la edición que él se�
 
 ## La pieza breve
 
-La forma habitual tiene tres niveles, en este orden:
+La forma habitual tiene cuatro niveles, en este orden:
 
 1. **Título**, de unas siete palabras: permite reconocer el asunto al recorrer los títulos.
-2. **Entradilla**, de unas veinte palabras: el párrafo inicial que entrega la conclusión sustentada, sin repetir el título. Dice a dónde llega el briefing para que el lector decida si quiere recorrer su explicación. No es una promesa de revelar después el hallazgo.
-3. **Cuerpo**, de setenta a cien palabras: explica el fundamento de esa conclusión, el contexto necesario y el contraste que cambia la lectura. Distingue lo comprobado de las afirmaciones ajenas y de la interpretación propia.
+2. **Introducción**, de una línea y sin cifras: dice en palabras llanas de qué va la pieza y qué significa, qué está pasando y a quién le pasa, para que el lector decida si quiere abrir la explicación completa. Nombra la situación, no el número: el dato viene después.
+3. **Entradilla**, de unas veinte palabras: entrega la conclusión sustentada con su dato, sin repetir el título ni la introducción. Dice a dónde llega el briefing. No es una promesa de revelar después el hallazgo.
+4. **Cuerpo**, de setenta a cien palabras: explica el fundamento de esa conclusión, el contexto necesario y el contraste que cambia la lectura. Distingue lo comprobado de las afirmaciones ajenas y de la interpretación propia.
 
-Las medidas orientan la escritura; no justifican añadir relleno ni quitar una condición indispensable. Cada nivel aporta algo que el anterior no daba. Si la evidencia deja una pregunta abierta, la entradilla expresa ese límite en vez de inventar una conclusión firme. Los enlaces con nombre permiten comprobar las fuentes sin sustituir la explicación.
+Las medidas orientan la escritura; no justifican añadir relleno ni quitar una condición indispensable. Cada nivel aporta algo que el anterior no daba: la introducción sitúa la situación sin cifras, la entradilla la sostiene con el dato y el cuerpo explica por qué. Si la evidencia deja una pregunta abierta, la entradilla expresa ese límite en vez de inventar una conclusión firme. Los enlaces con nombre permiten comprobar las fuentes sin sustituir la explicación.
 
 La pieza va sin ilustraciones y se entrega en el canal acordado. La forma breve no obliga a desplegar los apartados del informe detallado ni a enviarlo además por correo. No se rehacen entregas anteriores por este cambio de formato.
 
@@ -69,11 +70,11 @@ La edición indica qué asuntos hay que cubrir, pero no agota las fuentes ni las
 3. Se lee la edición entera.
 4. Se investiga cada tema con «Cómo se investiga la glosa».
 5. Se abre cada enlace y cada remisión que pida explicación, y se apunta lo que hay detrás con su dirección.
-6. Se escribe la pieza breve con título, entradilla y cuerpo; si se pidió un informe detallado, se usan sus apartados. El texto queda sin ilustraciones.
+6. Se escribe la pieza breve con título, introducción, entradilla y cuerpo; si se pidió un informe detallado, se usan sus apartados. El texto queda sin ilustraciones.
 7. Se declara en el briefing lo que no se pudo comprobar, junto a lo que afirma.
 8. Se entrega por el canal acordado. Si es correo, se usa el formato rico de «El informe por correo».
 9. Se comprueba que la pieza llegó a su destino: la entrega queda comprobada, no presumida.
-10. Se mira la entrega entera tal como la recibe el autor: título, entradilla, cuerpo y enlaces; en el informe detallado, sus apartados. Si llegó por correo, se abre el mensaje recibido en un navegador.
+10. Se mira la entrega entera tal como la recibe el autor: título, introducción, entradilla, cuerpo y enlaces; en el informe detallado, sus apartados. Si llegó por correo, se abre el mensaje recibido en un navegador.
 11. Si algo falla en lo que se ve, se corrige antes de dar el trabajo por entregado.
 12. Tras confirmar la entrega y completar su revisión, se mueve la edición original a la papelera. Si ya está allí, se conserva. Esta regla se aplica desde su incorporación: no mueve originales de briefings entregados antes ni autoriza el borrado definitivo.
 
@@ -83,7 +84,7 @@ Antes de enviarse, el briefing pasa esta revisión entera, con el texto a la vis
 
 1. **La edición es la pedida.** El boletín y la fecha corresponden a lo encargado.
 2. **La glosa está comprobada y aporta.** Cada explicación sale de fuentes abiertas, o se declara sin comprobar. El informe investiga el objeto sin heredar la conclusión del boletín. Distingue datos, atribuciones e interpretación propia; muestra las discrepancias que cambian la lectura y no confunde sucesión con causa.
-3. **Las partes completas y en orden.** La pieza breve tiene título de unas siete palabras, entradilla de unas veinte con la conclusión y cuerpo de setenta a cien que la sostiene, sin repetirse. El informe detallado sigue sus apartados y omite la glosa complementaria cuando no hace falta. Ninguna forma lleva ilustraciones.
+3. **Las partes completas y en orden.** La pieza breve tiene título de unas siete palabras, introducción de una línea sin cifras, entradilla de unas veinte con la conclusión y su dato, y cuerpo de setenta a cien que la sostiene, sin repetirse. El informe detallado sigue sus apartados y omite la glosa complementaria cuando no hace falta. Ninguna forma lleva ilustraciones.
 4. **Efectos sobre los activos, en el informe detallado.** El apartado explica el camino del hecho al activo con lo comprobado, o dice que no hay relación fundada; no predice precios, no recomienda operar y no nombra la plataforma donde se compran.
 5. **Dominio cero.** Cada palabra del briefing tiene el significado del diccionario o el que el briefing mismo le define.
 6. **Castellano claro.** El texto pasa la revisión de Elementos de Estilo: voz activa, frases que afirman y sin adorno que sobre.
